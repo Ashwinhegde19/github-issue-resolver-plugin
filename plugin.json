@@ -1,0 +1,11 @@
+{
+  "id": "github-issue-resolver",
+  "name": "GitHub Issue Resolver",
+  "version": "1.0.0",
+  "description": "Fetch and analyze GitHub repository issues",
+  "tools": [
+    "github_issues",
+    "github_issue_analyze"
+  ],
+  "entry": "index.js"
+}

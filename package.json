@@ -1,0 +1,11 @@
+{
+  "name": "github-issue-resolver",
+  "version": "1.0.0",
+  "description": "GitHub Issue Resolver plugin for OpenClaw - Fetch and analyze GitHub issues",
+  "main": "index.js",
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "openclaw": ">=2026.2.0"
+  }
+}
